@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Paskibra | Lion Adhiguna</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- =========================
+     HALAMAN ORIENTASI
+========================= -->
+
+<div id="welcomeScreen" class="welcome-screen">
+
+  <div class="welcome-bg-circle circle-1"></div>
+  <div class="welcome-bg-circle circle-2"></div>
+
+  <div class="welcome-content">
+
+    <div class="welcome-logo" id="welcomeLogo">
+      <span>L</span>
+    </div>
+
+    <div class="welcome-label">
+      PASKIBRA
+    </div>
+
+    <h1>
+      LION <span>ADHIGUNA</span>
+    </h1>
+
+    <p class="welcome-subtitle">
+      Mengenal lebih dekat kegiatan, anggota,
+      dan perjalanan Paskibra Lion Adhiguna.
+    </p>
+
+    <button
+      type="button"
+      id="startWelcome"
+      class="welcome-button"
+    >
+      MULAI MENJELAJAH
+      <span>→</span>
+    </button>
+
+    <div class="welcome-features">
+
+      <div class="welcome-feature">
+        <div class="welcome-feature-icon">👥</div>
+        <div>
+          <strong>ANGGOTA</strong>
+          <small>Kenali anggota kami</small>
+        </div>
+      </div>
+
+      <div class="welcome-feature">
+        <div class="welcome-feature-icon">📅</div>
+        <div>
+          <strong>KEGIATAN</strong>
+          <small>Lihat agenda kami</small>
+        </div>
+      </div>
+
+      <div class="welcome-feature">
+        <div class="welcome-feature-icon">🏆</div>
+        <div>
+          <strong>PRESTASI</strong>
+          <small>Perjalanan dan pencapaian</small>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="welcome-footer">
+      Lion Adhiguna • 2026
+    </div>
+
+  </div>
+
+</div>
+  <div id="loginScreen" class="login-screen">
+  <div class="login-box">
+
+    <div class="login-logo" id="loginLogo">
+      P
+    </div>
+
+    <h1>Paskibra Lion Adhiguna</h1>
+    <p>Management System</p>
+
+    <form id="loginForm">
+
+      <div class="login-input">
+        <span>👤</span>
+        <input
+          type="text"
+          id="loginUsername"
+          placeholder="Username"
+          autocomplete="username"
+          required
+        >
+      </div>
+
+      <div class="login-input">
+        <span>🔒</span>
+        <input
+          type="password"
+          id="loginPassword"
+          placeholder="Password"
+          autocomplete="current-password"
+          required
+        >
+        <button type="button" id="togglePassword">👁</button>
+      </div>
+
+      <label class="remember-login">
+        <input type="checkbox" id="rememberLogin">
+        <span>Ingat saya</span>
+      </label>
+
+      <button type="submit" class="login-button">
+        MASUK ADMIN
+      </button>
+
+      <p id="loginError" class="login-error"></p>
+
+    </form>
+
+    <div class="login-footer">
+      Lion Adhiguna • 2026
+    </div>
+
+  </div>
+  </div>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo" id="sidebarLogo">p</div>
+        <div class="logo-text">
+          <h1>Paskibra Lion Adhiguna</h1>
+          <p>Manajemen Unit</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="beranda">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z"/></svg>
+          Beranda
+        </button>
+        <button class="nav-item" data-page="acara">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Acara
+        </button>
+        <button class="nav-item" data-page="anggota">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          Anggota
+        </button>
+        <button class="nav-item" data-page="tentang">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Tentang
+        </button>
+      </nav>
+      <div class="sidebar-footer">Paskibra Lion Adhiguna</div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main">
+<header class="topbar">
+  <div class="topbar-left">
+    <button class="menu-btn" id="menuBtn" type="button">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+        fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+
+    <h1 class="page-title" id="pageTitle">Beranda</h1>
+  </div>
+
+  <button type="button" id="adminButton" class="admin-button">
+    🔐 ADMIN
+  </button>
+
+  <button class="btn btn-primary btn-sm"
+    id="headerAddBtn"
+    style="display:none;"
+    onclick="openAddModal()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+      fill="none" viewBox="0 0 24 24"
+      stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round"
+        d="M12 4v16m8-8H4"/>
+    </svg>
+    Tambah
+  </button>
+</header>
+
+      <div class="content">
+        <!-- BERANDA -->
+<section class="page active" id="page-beranda">
+
+  <!-- STATISTIK -->
+  <div class="stats-grid">
+
+    <div class="stat-card">
+      <div class="label">Total Anggota</div>
+      <div class="value accent" id="statAnggota">0</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="label">Total Acara</div>
+      <div class="value" id="statAcara">0</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="label">Acara Mendatang</div>
+      <div class="value" id="statUpcoming">0</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="label">Acara Selesai</div>
+      <div class="value" id="statDone">0</div>
+    </div>
+
+  </div>
+
+
+  <!-- AGENDA TERDEKAT -->
+  <div class="dashboard-section">
+
+    <div class="dashboard-section-header">
+      <h2>📅 Agenda Terdekat</h2>
+
+      <button
+        class="btn btn-outline btn-sm"
+        onclick="navigateTo('acara')"
+      >
+        Lihat Semua
+      </button>
+    </div>
+
+    <div
+      class="card-list"
+      id="berandaAcaraList"
+    ></div>
+
+  </div>
+
+
+<!-- PENGUMUMAN -->
+<div class="dashboard-section">
+
+  <div class="dashboard-section-header">
+    <h2>📢 Pengumuman Terbaru</h2>
+
+    <button
+      class="btn btn-primary btn-sm"
+      onclick="openPengumumanModal()"
+    >
+      + Tambah
+    </button>
+  </div>
+
+<div class="card-list" id="pengumumanList"></div>
+        📢
+      </div>
+
+      <strong>Belum ada pengumuman</strong>
+
+      <p>
+        Pengumuman terbaru akan muncul di sini.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- PRESTASI -->
+  <div class="dashboard-section">
+
+    <div class="dashboard-section-header">
+      <h2>🏆 Prestasi</h2>
+    </div>
+
+    <div class="dashboard-empty">
+
+      <div class="dashboard-empty-icon">
+        🏆
+      </div>
+
+      <strong>Belum ada data prestasi</strong>
+
+      <p>
+        Data prestasi Paskibra akan ditampilkan di sini.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+        <!-- ACARA -->
+        <section class="page" id="page-acara">
+          <div class="toolbar">
+            <div class="search-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <input type="text" id="searchAcara" placeholder="Cari acara..." oninput="renderAcara()" />
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="renderAcara()">Refresh</button>
+          </div>
+          <div class="card-list" id="acaraList"></div>
+        </section>
+
+        <!-- ANGGOTA -->
+        <section class="page" id="page-anggota">
+          <div class="toolbar">
+            <div class="search-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <input type="text" id="searchAnggota" placeholder="Cari anggota..." oninput="renderAnggota()" />
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="renderAnggota()">Refresh</button>
+          </div>
+          <div class="card-list" id="anggotaList"></div>
+        </section>
+
+        <!-- TENTANG -->
+        <section class="page" id="page-tentang">
+          <div style="background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);border:1px solid var(--border);max-width:560px;">
+            <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+              <div class="profile-logo" id="profileLogo">
+  <span>P</span>
+</div>
+
+<div>
+  <h2 style="font-size:20px;font-weight:700;">Paskibra Management</h2>
+  <p style="color:var(--text-muted);font-size:14px;">
+    Aplikasi modern untuk mengelola unit Paskibra
+  </p>
+
+  <label class="btn btn-outline btn-sm upload-logo-btn">
+    Tambah Logo
+    <input
+      type="file"
+      id="logoInput"
+      accept="image/*"
+      hidden
+    />
+  </label>
+</div>
+              <div>
+                <h2 style="font-size:20px;font-weight:700;">Paskibra Management</h2>
+                <p style="color:var(--text-muted);font-size:14px;">Aplikasi modern untuk mengelola unit Paskibra</p>
+              </div>
+            </div>
+            <p style="color:var(--text-muted);font-size:14px;margin-bottom:16px;line-height:1.7;">
+              Website ini dibuat untuk memudahkan pengelolaan data acara dan anggota Paskibra.
+            </p>
+            <ul style="font-size:14px;color:var(--text);padding-left:18px;line-height:1.9;">
+              <li>Manajemen Acara </li>
+              <li>Manajemen Anggota</li>
+              <li>Dashboard ringkas</li>
+              <li>Data tersimpan di </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Acara -->
+  <div class="modal-overlay" id="modalAcara">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">Tambah Acara</h2>
+        <button class="close-btn" onclick="closeModal()">✕</button>
+      </div>
+      <form id="formAcara" onsubmit="saveAcara(event)">
+        <input type="hidden" id="editId" />
+        <div class="form-group">
+          <label>Nama Acara</label>
+          <input type="text" id="namaAcara" required placeholder="Contoh: Latihan Gabungan" />
+        </div>
+        <div class="form-group">
+          <label>Tanggal</label>
+          <input type="date" id="tanggalAcara" required />
+        </div>
+        <div class="form-group">
+          <label>Lokasi</label>
+          <input type="text" id="lokasiAcara" required placeholder="Contoh: Lapangan Upacara" />
+        </div>
+        <div class="form-group">
+          <label>Status</label>
+          <select id="statusAcara">
+            <option value="upcoming">Akan Datang</option>
+            <option value="ongoing">Berlangsung</option>
+            <option value="done">Selesai</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Deskripsia</label>
+          <textarea id="deskripsiAcara" placeholder="Keterangan singkat..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModal()">Batal</button>
+          <button type="submit" class="btn btn-primary">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Anggota -->
+  <div class="modal-overlay" id="modalAnggota">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalAnggotaTitle">Tambah Anggota</h2>
+        <button class="close-btn" onclick="closeModalAnggota()">✕</button>
+      </div>
+      <form id="formAnggota" onsubmit="saveAnggota(event)">
+        <input type="hidden" id="editAnggotaId" />
+        <div class="form-group">
+          <label>Nama Lengkap</label>
+          <input type="text" id="namaAnggota" required placeholder="Nama anggota" />
+        </div>
+        <div class="form-group">
+          <label>Kelas</label>
+          <input type="text" id="kelasAnggota" required placeholder="Contoh: X TKJ 1" />
+        </div>
+        <div class="form-group">
+          <label>Jabatan</label>
+          <input type="text" id="jabatanAnggota" required placeholder="Contoh: Pampas" />
+        </div>
+        <div class="form-group">
+          <label>No. HP (opsional)</label>
+          <input type="tel" id="hpAnggota" placeholder="08********" />
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModalAnggota()">Batal</button>
+          <button type="submit" class="btn btn-primary">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <!-- MODAL PENGUMUMAN -->
+
+<div class="modal-overlay" id="modalPengumuman">
+
+  <div class="modal">
+
+    <div class="modal-header">
+
+      <h2>Tambah Pengumuman</h2>
+
+      <button
+        class="close-btn"
+        onclick="closePengumumanModal()"
+      >
+        ✕
+      </button>
+
+    </div>
+
+    <form id="formPengumuman">
+
+      <div class="form-group">
+        <label>Judul Pengumuman</label>
+
+        <input
+          type="text"
+          id="judulPengumuman"
+          required
+          placeholder="Contoh: Perubahan Jadwal Latihan"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Tanggal</label>
+
+        <input
+          type="date"
+          id="tanggalPengumuman"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Isi Pengumuman</label>
+
+        <textarea
+          id="isiPengumuman"
+          required
+          placeholder="Tulis isi pengumuman..."
+        ></textarea>
+      </div>
+
+      <div class="form-actions">
+
+        <button
+          type="button"
+          class="btn btn-outline"
+          onclick="closePengumumanModal()"
+        >
+          Batal
+        </button>
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+          Simpan
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
